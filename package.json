@@ -1,0 +1,12 @@
+{
+  "name": "msw-browser-abort-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "predev": "msw init public --save",
+    "dev": "vite --host 127.0.0.1 --strictPort"
+  },
+  "msw": { "workerDirectory": ["public"] },
+  "dependencies": { "msw": "3.0.13" },
+  "devDependencies": { "vite": "8.4.4" }
+}
